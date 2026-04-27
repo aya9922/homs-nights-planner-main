@@ -40,9 +40,9 @@ const EventPlanner = () => {
   ];
 
   const eventTypes = [
-    { id: "birthday", name: t("planner.birthdayParty"), icon: Cake, color: "from-pink-500 to-rose-600" },
-    { id: "wedding", name: t("planner.wedding"), icon: Heart, color: "from-red-500 to-pink-600" },
-    { id: "graduation", name: t("planner.graduation"), icon: GraduationCap, color: "from-blue-500 to-indigo-600" },
+    { id: "birthday", name: t("planner.birthdayParty"), icon: Cake, color: "from-[#8A2BE2] to-[#00F5FF]" },
+    { id: "wedding", name: t("planner.wedding"), icon: Heart, color: "from-[#00F5FF] to-[#8A2BE2]" },
+    { id: "graduation", name: t("planner.graduation"), icon: GraduationCap, color: "from-[#8A2BE2] via-[#7A2DFF] to-[#00F5FF]" },
   ];
 
   const toggleService = (serviceId: string) => {
@@ -92,13 +92,13 @@ const EventPlanner = () => {
             className="text-center mb-12"
           >
             <div className="inline-flex items-center gap-2 glass px-4 py-2 rounded-full mb-4">
-              <PartyPopper className="w-4 h-4 text-primary" />
+              <PartyPopper className="w-4 h-4 text-[#00F5FF]" />
               <span className="text-sm font-medium text-muted-foreground">
                 {t("planner.privateEvents")}
               </span>
             </div>
             <h1 className="text-4xl md:text-5xl font-bold mb-4">
-              {t("planner.planDream")} <span className="text-primary neon-text">{t("planner.dreamEvent")}</span>
+              {t("planner.planDream")} <span className="gradient-text neon-text">{t("planner.dreamEvent")}</span>
             </h1>
             <p className="text-muted-foreground max-w-xl mx-auto">
               {t("planner.createMemories")}

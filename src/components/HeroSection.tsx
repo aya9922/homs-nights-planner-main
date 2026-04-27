@@ -13,6 +13,7 @@ const HeroSection = () => {
       <div className="absolute inset-0 hero-gradient" />
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-[128px] animate-pulse" />
       <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-primary/10 rounded-full blur-[128px] animate-pulse" style={{ animationDelay: "1s" }} />
+      <div className="absolute top-[15%] right-[20%] w-80 h-80 bg-[#00F5FF]/10 rounded-full blur-[140px] animate-pulse" style={{ animationDelay: "1.4s" }} />
       
       {/* Floating Elements */}
       <motion.div
@@ -66,7 +67,7 @@ const HeroSection = () => {
             className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-tight mb-6"
           >
             {t("hero.title1")}{" "}
-            <span className="text-primary neon-text">{t("hero.title2")}</span>
+            <span className="gradient-text neon-text">{t("hero.title2")}</span>
             <br />
             {t("hero.title3")}
           </motion.h1>

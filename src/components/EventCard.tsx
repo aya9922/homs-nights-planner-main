@@ -39,13 +39,14 @@ const EventCard = ({
       viewport={{ once: true }}
       transition={{ duration: 0.5 }}
       whileHover={{ y: -8, scale: 1.02 }}
-      className={`group relative overflow-hidden rounded-2xl ${
-        featured ? "neon-border animate-glow-pulse" : "glass-card"
-      }`}
+      className={`group relative rounded-2xl p-[1px] ${
+        featured ? "shadow-neon-intense animate-glow-pulse" : "shadow-neon"
+      } bg-[linear-gradient(135deg,rgba(138,43,226,0.75)_0%,rgba(0,245,255,0.65)_100%)]`}
     >
+      <div className={`relative overflow-hidden rounded-2xl ${featured ? "glass-card" : "glass-card"}`}>
       {/* Featured Badge */}
       {featured && (
-        <div className={`absolute top-4 ${isRTL ? "left-4" : "right-4"} z-10 flex items-center gap-1.5 bg-primary px-3 py-1.5 rounded-full text-xs font-bold text-primary-foreground shadow-neon ${isRTL ? "flex-row-reverse" : ""}`}>
+        <div className={`absolute top-4 ${isRTL ? "left-4" : "right-4"} z-10 flex items-center gap-1.5 bg-[linear-gradient(90deg,#8A2BE2_0%,#00F5FF_100%)] px-3 py-1.5 rounded-full text-xs font-bold text-white shadow-neon-intense ${isRTL ? "flex-row-reverse" : ""}`}>
           <Sparkles className="w-3 h-3" />
           {t("event.featured")}
         </div>
@@ -58,28 +59,28 @@ const EventCard = ({
           alt={title}
           className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0F021F]/90 via-[#0F021F]/30 to-transparent" />
         
         {/* Price Badge */}
-        <div className={`absolute bottom-4 ${isRTL ? "right-4" : "left-4"} bg-primary/90 backdrop-blur-sm px-4 py-2 rounded-xl`}>
-          <span className="text-primary-foreground font-bold text-lg">${price}</span>
+        <div className={`absolute bottom-4 ${isRTL ? "right-4" : "left-4"} bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/10 shadow-neon`}>
+          <span className="text-white font-bold text-lg">${price}</span>
         </div>
       </div>
 
       {/* Content */}
       <div className="p-5 space-y-4">
-        <h3 className="text-xl font-bold text-foreground line-clamp-1 group-hover:text-primary transition-colors">
+        <h3 className="text-xl font-black text-foreground line-clamp-1 group-hover:text-[#00F5FF] transition-colors">
           {title}
         </h3>
 
         {/* Info Row */}
         <div className="flex flex-wrap gap-3 text-sm text-muted-foreground">
           <div className="flex items-center gap-1.5">
-            <Calendar className="w-4 h-4 text-primary" />
+              <Calendar className="w-4 h-4 text-[#00F5FF]" />
             {date}
           </div>
           <div className="flex items-center gap-1.5">
-            <MapPin className="w-4 h-4 text-primary" />
+              <MapPin className="w-4 h-4 text-[#00F5FF]" />
             {location}
           </div>
         </div>
@@ -88,8 +89,8 @@ const EventCard = ({
         <div className="space-y-2">
           <div className={`flex items-center justify-between text-sm ${isRTL ? "flex-row-reverse" : ""}`}>
             <div className={`flex items-center gap-1.5 ${isRTL ? "flex-row-reverse" : ""}`}>
-              <Users className="w-4 h-4 text-primary" />
-              <span className={isLowSeats ? "text-primary font-semibold" : "text-muted-foreground"}>
+              <Users className="w-4 h-4 text-[#00F5FF]" />
+              <span className={isLowSeats ? "text-[#00F5FF] font-semibold" : "text-muted-foreground"}>
                 {availableSeats} {t("event.seats")}
               </span>
             </div>
@@ -102,7 +103,9 @@ const EventCard = ({
               viewport={{ once: true }}
               transition={{ duration: 1, delay: 0.3 }}
               className={`h-full rounded-full ${
-                isLowSeats ? "bg-primary shadow-neon" : "bg-primary/70"
+                isLowSeats
+                  ? "bg-[linear-gradient(90deg,#8A2BE2_0%,#00F5FF_100%)] shadow-neon-intense"
+                  : "bg-[#00F5FF]/70"
               }`}
             />
           </div>
@@ -130,11 +133,12 @@ const EventCard = ({
           <motion.button
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
-            className={`w-full mt-2 py-3 rounded-xl bg-primary/10 border border-primary/30 text-primary font-semibold hover:bg-primary hover:text-primary-foreground hover:shadow-neon transition-all duration-300 ${isRTL ? "flex-row-reverse" : ""}`}
+            className={`w-full mt-2 py-3 rounded-full bg-white/5 border border-white/12 text-white font-semibold hover:bg-[linear-gradient(90deg,#8A2BE2_0%,#00F5FF_100%)] hover:border-white/0 hover:shadow-neon-intense transition-all duration-300 ${isRTL ? "flex-row-reverse" : ""}`}
           >
             {t("event.viewDetails")}
           </motion.button>
         </Link>
+      </div>
       </div>
     </motion.div>
   );

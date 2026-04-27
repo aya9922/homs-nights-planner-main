@@ -63,8 +63,8 @@ export default {
         "3xl": "1.5rem",
       },
       boxShadow: {
-        'neon': '0 0 20px hsl(358 83% 50% / 0.5), 0 0 40px hsl(358 83% 50% / 0.3)',
-        'neon-intense': '0 0 10px hsl(358 83% 50% / 0.8), 0 0 20px hsl(358 83% 50% / 0.6), 0 0 40px hsl(358 83% 50% / 0.4)',
+        'neon': '0 0 20px rgba(138, 43, 226, 0.30)',
+        'neon-intense': '0 0 28px rgba(0, 245, 255, 0.38)',
         'glass': '0 8px 32px 0 rgba(0, 0, 0, 0.37)',
       },
       backdropBlur: {
@@ -92,8 +92,8 @@ export default {
           "100%": { opacity: "1", transform: "scale(1)" },
         },
         "glow-pulse": {
-          "0%, 100%": { boxShadow: "0 0 20px hsl(358 83% 50% / 0.5)" },
-          "50%": { boxShadow: "0 0 40px hsl(358 83% 50% / 0.8)" },
+          "0%, 100%": { boxShadow: "0 0 20px rgba(138, 43, 226, 0.28)" },
+          "50%": { boxShadow: "0 0 28px rgba(0, 245, 255, 0.34)" },
         },
       },
       animation: {

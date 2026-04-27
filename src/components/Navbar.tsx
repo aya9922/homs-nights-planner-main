@@ -30,17 +30,17 @@ const Navbar = () => {
         <div className={`flex items-center justify-between h-20 ${isRTL ? "flex-row-reverse" : ""}`}>
           {/* Logo */}
           <Link to="/" className={`flex items-center gap-3 group ${isRTL ? "flex-row-reverse" : ""}`}>
-            <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center shadow-neon group-hover:shadow-neon-intense transition-all duration-300">
-              <span className="text-primary-foreground font-black text-lg">H</span>
+            <div className="w-10 h-10 rounded-xl bg-[#00F5FF] flex items-center justify-center shadow-neon group-hover:shadow-neon-intense transition-all duration-300">
+              <span className="text-[#0F021F] font-black text-lg">H</span>
             </div>
             <span className="text-xl font-bold text-foreground">
               {isRTL ? (
                 <>
-                  <span className="text-primary neon-text">إيفنتس</span> حمص
+                  <span className="text-[#00F5FF] neon-text">إيفنتس</span> حمص
                 </>
               ) : (
                 <>
-                  Homs <span className="text-primary neon-text">Events</span>
+                  Homs <span className="text-[#00F5FF] neon-text">Events</span>
                 </>
               )}
             </span>
@@ -54,7 +54,7 @@ const Navbar = () => {
                 to={item.href}
                 className={`relative text-sm font-medium transition-colors duration-300 ${
                   isActive(item.href)
-                    ? "text-primary"
+                    ? "text-[#00F5FF]"
                     : "text-muted-foreground hover:text-foreground"
                 }`}
               >
@@ -62,7 +62,7 @@ const Navbar = () => {
                 {isActive(item.href) && (
                   <motion.div
                     layoutId="navbar-indicator"
-                    className="absolute -bottom-1 left-0 right-0 h-0.5 bg-primary shadow-neon"
+                    className="absolute -bottom-1 left-0 right-0 h-0.5 bg-[#00F5FF] shadow-neon"
                   />
                 )}
               </Link>
@@ -88,7 +88,7 @@ const Navbar = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 text-foreground hover:text-primary transition-colors"
+            className="md:hidden p-2 text-foreground hover:text-[#00F5FF] transition-colors"
           >
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -115,7 +115,7 @@ const Navbar = () => {
                   onClick={() => setIsOpen(false)}
                   className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all ${isRTL ? "flex-row-reverse" : ""} ${
                     isActive(item.href)
-                      ? "bg-primary/20 text-primary"
+                      ? "bg-[#00F5FF]/10 text-[#00F5FF] shadow-neon"
                       : "text-muted-foreground hover:bg-white/5 hover:text-foreground"
                   }`}
                 >

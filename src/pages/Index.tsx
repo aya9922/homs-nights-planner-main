@@ -57,7 +57,7 @@ const Index = () => {
             </div>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               {t("featured.title")}{" "}
-              <span className="text-primary neon-text">{t("featured.titleHighlight")}</span>
+              <span className="gradient-text neon-text">{t("featured.titleHighlight")}</span>
             </h2>
             <p className="text-muted-foreground max-w-xl mx-auto">
               {t("featured.subtitle")}
